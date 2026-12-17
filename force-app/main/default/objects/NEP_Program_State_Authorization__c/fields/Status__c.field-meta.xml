@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status__c</fullName>
+    <description>Authorization status of the program in the state. Required. Drives Authorized indicator, Status Reason values and Status Modified By/Date. Origin: EAPB-2314.</description>
+    <inlineHelpText>Where the program stands in this state.</inlineHelpText>
+    <label>Status</label>
+    <required>true</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Program_State_Status</valueSetName>
+    </valueSet>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+</CustomField>

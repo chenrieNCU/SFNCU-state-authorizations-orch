@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_Reason__c</fullName>
+    <description>One or more reasons for the status. Dependent on Status: only Authorized and Not Authorized have reasons. Required for those two statuses and must belong to the chosen status (enforced by validation rules). Origin: EAPB-2314.</description>
+    <inlineHelpText>Pick one or more reasons. Required for Authorized and Not Authorized.</inlineHelpText>
+    <label>Status Reason</label>
+    <required>false</required>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Status__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>Program_State_Status_Reason</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Authorized</controllingFieldValue>
+            <valueName>Program disclosure approval and implementation from NU Legal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Authorized</controllingFieldValue>
+            <valueName>State regulatory agency program approval</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Authorized</controllingFieldValue>
+            <valueName>Board licensure approval (licensure programs only)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Not Authorized</controllingFieldValue>
+            <valueName>Program disclosures have not been approved and/or implemented by NU Legal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Not Authorized</controllingFieldValue>
+            <valueName>Program does not meet the state requirements</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Not Authorized</controllingFieldValue>
+            <valueName>Program needs state licensure board approval</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Not Authorized</controllingFieldValue>
+            <valueName>Program does not meet the state&apos;s licensure requirements</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Not Authorized</controllingFieldValue>
+            <valueName>Leadership determination not to offer program in the state</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+</CustomField>

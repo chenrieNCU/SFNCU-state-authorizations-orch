@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>StatusReasonRequired</fullName>
+    <active>true</active>
+    <description>Status Reason is required when Status is Authorized or Not Authorized, for UI edits and data loads. Origin: EAPB-2314.</description>
+    <errorConditionFormula>(ISPICKVAL(Status__c, "Authorized") || ISPICKVAL(Status__c, "Not Authorized")) &amp;&amp;
+ISBLANK(Status_Reason__c)</errorConditionFormula>
+    <errorDisplayField>Status_Reason__c</errorDisplayField>
+    <errorMessage>Status Reason is required for Authorized and Not Authorized. Select at least one reason and save again.</errorMessage>
+</ValidationRule>

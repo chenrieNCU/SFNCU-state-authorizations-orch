@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>State__c</fullName>
+    <description>US jurisdiction the authorization applies to (full state name from the shared State value set). Required. A validation rule limits it to the 50 states, DC, Puerto Rico and US Virgin Islands. Part of the duplicate key. Origin: EAPB-2314.</description>
+    <inlineHelpText>The state, DC, Puerto Rico or US Virgin Islands.</inlineHelpText>
+    <label>State</label>
+    <required>true</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>State</valueSetName>
+    </valueSet>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+</CustomField>
