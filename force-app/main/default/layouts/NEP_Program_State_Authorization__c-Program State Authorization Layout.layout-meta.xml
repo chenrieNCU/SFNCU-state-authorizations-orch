@@ -44,15 +44,15 @@
                 <field>Status_Reason__c</field>
             </layoutItems>
             <layoutItems>
-                <behavior>Readonly</behavior>
+                <behavior>Edit</behavior>
                 <field>Authorized__c</field>
             </layoutItems>
             <layoutItems>
-                <behavior>Readonly</behavior>
+                <behavior>Edit</behavior>
                 <field>Status_by__c</field>
             </layoutItems>
             <layoutItems>
-                <behavior>Readonly</behavior>
+                <behavior>Edit</behavior>
                 <field>Status_DateTime__c</field>
             </layoutItems>
         </layoutColumns>
@@ -88,7 +88,7 @@
         <label>System Information</label>
         <layoutColumns>
             <layoutItems>
-                <behavior>Readonly</behavior>
+                <behavior>Edit</behavior>
                 <field>Program_Type__c</field>
             </layoutItems>
             <layoutItems>
@@ -108,7 +108,7 @@
                 <field>Ext_Id__c</field>
             </layoutItems>
             <layoutItems>
-                <behavior>Readonly</behavior>
+                <behavior>Edit</behavior>
                 <field>Authorization_Key__c</field>
             </layoutItems>
         </layoutColumns>

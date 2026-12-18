@@ -28,10 +28,6 @@
         <name>CustomObject</name>
     </types>
     <types>
-        <members>RT_Program_State_Authorization_Set_System_Fields</members>
-        <name>Flow</name>
-    </types>
-    <types>
         <members>Program_State_Status</members>
         <members>Program_State_Status_Reason</members>
         <name>GlobalValueSet</name>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Authorization_Key__c</fullName>
-    <description>Unique duplicate-prevention key: Program Id | Specialization Id (or PROGRAM) | State. Guarantees one program-level record per program and state and at most one record per specialization and state. Set by flow RT_Program_State_Authorization_Set_System_Fields; do not edit. Origin: EAPB-2314.</description>
-    <inlineHelpText>Set automatically. Prevents duplicate records.</inlineHelpText>
+    <description>Unique duplicate-prevention key: Program Id | Specialization Id (or PROGRAM) | State. Entered by the data load or by hand; no automation sets it, so duplicates are blocked only where it is filled. Origin: EAPB-2314.</description>
+    <inlineHelpText>Unique key: Program Id | Specialization Id (or PROGRAM) | State. Blocks duplicates when filled.</inlineHelpText>
     <label>Authorization Key</label>
     <caseSensitive>false</caseSensitive>
     <externalId>false</externalId>

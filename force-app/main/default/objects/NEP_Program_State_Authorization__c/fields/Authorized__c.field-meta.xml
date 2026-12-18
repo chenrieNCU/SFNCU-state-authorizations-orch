@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Authorized__c</fullName>
-    <description>System-set indicator of whether enrollment is permitted under the status: Yes for Authorized, Exempt and Exempt - Except for On-Ground Activities; No for Not Authorized and Pending. Set by flow RT_Program_State_Authorization_Set_System_Fields; do not edit. Origin: EAPB-2314.</description>
-    <inlineHelpText>Set automatically from Status.</inlineHelpText>
+    <description>Whether enrollment is permitted under the status: Yes for Authorized, Exempt and Exempt - Except for On-Ground Activities; No for Not Authorized and Pending. Entered by the data load or by hand; no automation sets it. Origin: EAPB-2314.</description>
+    <inlineHelpText>Tick when the status permits enrollment (Authorized, Exempt, Exempt - Except for On-Ground Activities).</inlineHelpText>
     <label>Authorized</label>
     <defaultValue>false</defaultValue>
     <type>Checkbox</type>
