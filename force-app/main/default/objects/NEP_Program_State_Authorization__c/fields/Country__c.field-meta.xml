@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Country__c</fullName>
+    <description>Country of the jurisdiction, stored as the ISO 3166-1 alpha-2 code (e.g. US) from the ISO Country value set. Controls State. Required; defaults to US. Origin: EAPB-2314.</description>
+    <inlineHelpText>Country of the jurisdiction. Defaults to United States.</inlineHelpText>
     <label>Country</label>
-    <required>false</required>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
     <trackTrending>false</trackTrending>
     <type>Picklist</type>
     <valueSet>
         <restricted>true</restricted>
-        <valueSetName>Country</valueSetName>
+        <valueSetName>ISO_Country</valueSetName>
     </valueSet>
 </CustomField>

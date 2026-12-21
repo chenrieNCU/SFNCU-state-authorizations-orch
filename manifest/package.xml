@@ -27,6 +27,8 @@
         <name>CustomObject</name>
     </types>
     <types>
+        <members>ISO_Country</members>
+        <members>ISO_State_Province</members>
         <members>Program_State_Status</members>
         <members>Program_State_Status_Reason</members>
         <name>GlobalValueSet</name>
