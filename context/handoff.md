@@ -41,25 +41,24 @@
 <!-- orchestrate:session-state:start -->
 <!-- Written by Orchestrate at the end of each session. Edits inside this block are
      replaced next session; anything OUTSIDE it is yours and is never touched. -->
-### Engagement state — 2026-12-18
-**Status:** at risk — Remaining 28 components deployed to Dev1 and PR #1 pushed; flow still exists inactive in Dev1 (token failed, admin deletion needed); field…
+### Engagement state — 2026-12-21
+**Status:** at risk — Ext_Id__c removed from ncuedu--dev1 and pushed (PR #1); flow deletion, field access and State_Code__c check still open
 
 **Done this session**
-- Deployed remaining 28 components to ncuedu--dev1 (deploy 0AfWG00000KbHw20AF, 0 errors), read back from org
-- Committed 63f424f and pushed to state-authorizations (PR #1 updated)
-- Commented on EAPB-2314 with deploy result and leftover flow
-- Saved delete-failure reasons to project gotchas file
-- Flow RT_Program_State_Authorization_Set_System_Fields has no active version; inactive copy remains in Dev1 (delete via API failed with 401)
+- Deployed Ext_Id__c removal to ncuedu--dev1 (deploy 0AfWG00000KcwvV0AR): 2 components, 0 errors
+- Verified in org: Ext_Id__c field no longer exists on NEP_Program_State_Authorization__c
+- Committed 65994b8 and pushed to state-authorizations (PR #1)
+- Commented deploy details on EAPB-2314
 
 **Open items**
-- Admin to delete inactive flow RT_Program_State_Authorization_Set_System_Fields in Dev1 (Setup → Flows → Delete); delete manifest still lists it
+- Admin to delete inactive flow RT_Program_State_Authorization_Set_System_Fields in Dev1 via Setup → Flows; delete manifest still lists it
 - Add field access for Specialization__c and Authorization_Key__c to an existing permission set or profile (user to name it)
 - Unique Authorization_Key__c does not block duplicates on hand-created records
 - Confirm no reports, dynamic Apex or text references to State_Code__c before production
 - Compliance edit access (AC9) pending permission set work
 - EAPB-2314 Redesign the State Restriction record (In Progress, Cameron Henrie): Status Reason design open with Niji Sam
-- EAPB-2287 Initial data load from compliance spreadsheet
-- Get Compliance to confirm date semantics and the Guam question
+- Relabel date fields and fix status label
+- Add unique composite external ID for program/state/specialization and verify Authorization_Key__c population
 
 **Decisions**
 - Mass update is Phase 2 and replaces the 'Add a new restriction' concept
@@ -69,22 +68,22 @@
 - Remove NEP_Program_State_Authorization__c.State_Code__c as duplicate of State__c (executed)
 - New permission sets not created in this deploy; access to be added to an existing permission set or profile
 - Inactive flow deletion approved by user; direct API delete failed, so admin deletion in Setup is the route
+- Ext_Id__c removal approved and deployed
 
 **Blockers**
 - Field access needs the user to name an existing permission set or profile
-- Flow deletion in Dev1 requires an admin via Setup (API token/delete failed)
+- Flow deletion in Dev1 requires an admin via Setup (API delete failed); deploys using the repo delete list will fail until then
 
 **Next**
-- Admin deletes the inactive flow in Dev1 Setup
+- Admin deletes the inactive flow in Dev1 Setup, then remove it from the delete manifest
 - User names permission set or profile; add and deploy field access for Specialization__c and Authorization_Key__c
-- Search reports, dynamic Apex and text for State_Code__c references
+- Search reports, dynamic Apex and text for State_Code__c references before production
 - Decide Status Reason design with Niji Sam
-- Add unique composite external ID for program/state/specialization and verify Authorization_Key__c population
+- Add unique composite external ID and verify Authorization_Key__c population
 - Relabel date fields and fix status label
-- Obtain Compliance confirmation on date semantics and Guam
 
-**Checked live on 2026-12-18:** the repository, Jira
-### Last session — 2026-12-18
+**Checked live on 2026-12-21:** the repository, Jira
+### Last session — 2026-12-21
 | | |
 |---|---|
 | Type | BUILD |
@@ -100,15 +99,18 @@
 • Deployed to org: yes — ncuedu--dev1 · NOT read back from the org: the deploy's result listed no components (run it with --json, and not --async, so Orchestrate can check the org)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-I ran your approved command once, unchanged. **It didn't delete the flow.** The token step failed with `Use: command not found`, which means `sf org display` didn't return a usable access token for this connection, so the DELETE came back **HTTP 401**. The follow-up queries show the flow is still in `ncuedu--dev1`: definition `300WG00001HTDSdYAP` and version `301WG00001Xcf6xYAB`.
+I ran your approved command once, unchanged, and it worked. Deploy `0AfWG00000KcwvV0AR` deployed 2 components with 0 errors:
+- **Deleted:** the `NEP_Program_State_Authorization__c.Ext_Id__c` field
+- **Updated:** the Program State Authorization Layout, which no longer shows that field
 
-I tried two other ways to delete it, and neither worked:
-- The CLI's own REST command (`sf api request rest --method DELETE --body ""`) failed with "No 'mode' found in 'body' entry".
-- A request-file version was blocked by a session guard before it ran, because it mistook the call for a sandbox change. Nothing was sent.
+**Checked in `ncuedu--dev1` afterwards:** searching the object's field list for `Ext_Id__c` returns 0 rows, so the field is gone.
 
-I've stopped there and won't keep trying.
+**Also done:**
+- **Pushed:** commit `65994b8` is on `state-authorizations`, so it's now part of [PR #1](https://github.com/chenrieNCU/SFNCU-state-authorizations-orch/pull/1). The working copy has no changes left over.
+- **Jira:** added a comment to EAPB-2314 with the deploy details.
 
-**The flow 
+**Still open from earlier:**
+- **Leftover flow:** the inact
 
 _[summary truncated — see the session record for the full text]_
 <!-- orchestrate:session-state:end -->
