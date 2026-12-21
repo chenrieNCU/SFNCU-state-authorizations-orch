@@ -8,7 +8,6 @@
         <members>NEP_Program_State_Authorization__c.Comment__c</members>
         <members>NEP_Program_State_Authorization__c.Country__c</members>
         <members>NEP_Program_State_Authorization__c.Enrollment_Effective_Date__c</members>
-        <members>NEP_Program_State_Authorization__c.Ext_Id__c</members>
         <members>NEP_Program_State_Authorization__c.Institution_Code__c</members>
         <members>NEP_Program_State_Authorization__c.Institution__c</members>
         <members>NEP_Program_State_Authorization__c.Lead_Effective_Date__c</members>

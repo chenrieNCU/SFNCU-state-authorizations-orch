@@ -4,5 +4,9 @@
         <members>RT_Program_State_Authorization_Set_System_Fields</members>
         <name>Flow</name>
     </types>
+    <types>
+        <members>NEP_Program_State_Authorization__c.Ext_Id__c</members>
+        <name>CustomField</name>
+    </types>
     <version>64.0</version>
 </Package>
