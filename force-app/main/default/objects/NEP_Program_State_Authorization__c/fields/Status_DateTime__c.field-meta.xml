@@ -5,7 +5,7 @@
     <inlineHelpText>Date and time the status last changed.</inlineHelpText>
     <label>Status Modified Date</label>
     <required>false</required>
-    <type>DateTime</type>
     <trackHistory>false</trackHistory>
     <trackTrending>false</trackTrending>
+    <type>DateTime</type>
 </CustomField>

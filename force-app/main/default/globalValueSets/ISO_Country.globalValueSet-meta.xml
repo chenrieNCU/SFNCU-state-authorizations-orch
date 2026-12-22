@@ -293,7 +293,7 @@
     <customValue>
         <fullName>CI</fullName>
         <default>false</default>
-        <label>Côte d'Ivoire</label>
+        <label>Côte d&apos;Ivoire</label>
     </customValue>
     <customValue>
         <fullName>DK</fullName>
@@ -588,7 +588,7 @@
     <customValue>
         <fullName>KP</fullName>
         <default>false</default>
-        <label>Korea, Democratic People's Republic of</label>
+        <label>Korea, Democratic People&apos;s Republic of</label>
     </customValue>
     <customValue>
         <fullName>KR</fullName>
@@ -608,7 +608,7 @@
     <customValue>
         <fullName>LA</fullName>
         <default>false</default>
-        <label>Lao People's Democratic Republic</label>
+        <label>Lao People&apos;s Democratic Republic</label>
     </customValue>
     <customValue>
         <fullName>LV</fullName>

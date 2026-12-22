@@ -5,6 +5,8 @@
     <inlineHelpText>Pick one or more reasons. Required for Authorized and Not Authorized.</inlineHelpText>
     <label>Status Reason</label>
     <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
     <type>MultiselectPicklist</type>
     <valueSet>
         <controllingField>Status__c</controllingField>
@@ -44,6 +46,4 @@
         </valueSettings>
     </valueSet>
     <visibleLines>4</visibleLines>
-    <trackHistory>true</trackHistory>
-    <trackTrending>false</trackTrending>
 </CustomField>

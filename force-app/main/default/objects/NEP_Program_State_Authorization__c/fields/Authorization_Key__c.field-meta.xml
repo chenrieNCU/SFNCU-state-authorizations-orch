@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Authorization_Key__c</fullName>
+    <caseSensitive>false</caseSensitive>
     <description>Unique duplicate-prevention key: Program Id | Specialization Id (or PROGRAM) | State. Entered by the data load or by hand; no automation sets it, so duplicates are blocked only where it is filled. Origin: EAPB-2314.</description>
+    <externalId>false</externalId>
     <inlineHelpText>Unique key: Program Id | Specialization Id (or PROGRAM) | State. Blocks duplicates when filled.</inlineHelpText>
     <label>Authorization Key</label>
-    <caseSensitive>false</caseSensitive>
-    <externalId>false</externalId>
     <length>100</length>
     <required>false</required>
-    <type>Text</type>
-    <unique>true</unique>
     <trackHistory>false</trackHistory>
     <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
 </CustomField>

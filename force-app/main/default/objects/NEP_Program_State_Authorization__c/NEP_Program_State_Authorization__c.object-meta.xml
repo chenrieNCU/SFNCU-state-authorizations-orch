@@ -158,6 +158,7 @@
     <nameField>
         <displayFormat>PSA-{0000}</displayFormat>
         <label>Name</label>
+        <trackHistory>false</trackHistory>
         <type>AutoNumber</type>
     </nameField>
     <pluralLabel>Program State Authorizations</pluralLabel>

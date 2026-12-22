@@ -4,8 +4,8 @@
     <description>Date the status takes effect for new enrollments from the RFI and Online Application forms (previously New Enrollment Effective Date). Required for every status. Used by the marketing site integration (EAPB-2319). Origin: EAPB-2314.</description>
     <inlineHelpText>Date the status takes effect for new leads from RFI and Online Application forms.</inlineHelpText>
     <label>Lead Effective Date</label>
-    <required>true</required>
-    <type>Date</type>
+    <required>false</required>
     <trackHistory>true</trackHistory>
     <trackTrending>false</trackTrending>
+    <type>Date</type>
 </CustomField>

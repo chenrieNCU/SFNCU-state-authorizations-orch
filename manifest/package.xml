@@ -14,6 +14,7 @@
         <members>NEP_Program_State_Authorization__c.Program_Code__c</members>
         <members>NEP_Program_State_Authorization__c.Program_Type__c</members>
         <members>NEP_Program_State_Authorization__c.Program__c</members>
+        <members>NEP_Program_State_Authorization__c.Specialization_Code__c</members>
         <members>NEP_Program_State_Authorization__c.Specialization__c</members>
         <members>NEP_Program_State_Authorization__c.State__c</members>
         <members>NEP_Program_State_Authorization__c.Status_DateTime__c</members>
