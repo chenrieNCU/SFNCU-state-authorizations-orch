@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_by__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>User who last changed the Status. Entered by the data load or by hand; no automation sets it. Field history on Status also records every change. Origin: EAPB-2314.</description>
+    <inlineHelpText>User who last changed the status.</inlineHelpText>
+    <label>Status Modified By</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Program_State_Authorizations</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

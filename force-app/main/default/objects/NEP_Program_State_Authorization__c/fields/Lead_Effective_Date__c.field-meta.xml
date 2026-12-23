@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead_Effective_Date__c</fullName>
+    <description>Date the status takes effect for new enrollments from the RFI and Online Application forms (previously New Enrollment Effective Date). Required for every status. Used by the marketing site integration (EAPB-2319). Origin: EAPB-2314.</description>
+    <inlineHelpText>Date the status takes effect for new leads from RFI and Online Application forms.</inlineHelpText>
+    <label>Lead Effective Date</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

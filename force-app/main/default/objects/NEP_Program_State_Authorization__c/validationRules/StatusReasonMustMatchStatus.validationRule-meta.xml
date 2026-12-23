@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>StatusReasonMustMatchStatus</fullName>
+    <active>false</active>
+    <description>Each selected Status Reason must belong to the chosen Status. Pending and Exempt statuses take no reasons. Enforces the dependency for data loads and API writes too. Origin: EAPB-2314.</description>
+    <errorConditionFormula>IF(ISPICKVAL(Status__c, &quot;Authorized&quot;),
+  INCLUDES(Status_Reason__c, &quot;Program disclosures have not been approved and/or implemented by NU Legal&quot;) ||
+    INCLUDES(Status_Reason__c, &quot;Program does not meet the state requirements&quot;) ||
+    INCLUDES(Status_Reason__c, &quot;Program needs state licensure board approval&quot;) ||
+    INCLUDES(Status_Reason__c, &quot;Program does not meet the state&apos;s licensure requirements&quot;) ||
+    INCLUDES(Status_Reason__c, &quot;Leadership determination not to offer program in the state&quot;),
+IF(ISPICKVAL(Status__c, &quot;Not Authorized&quot;),
+  INCLUDES(Status_Reason__c, &quot;Program disclosure approval and implementation from NU Legal&quot;) ||
+    INCLUDES(Status_Reason__c, &quot;State regulatory agency program approval&quot;) ||
+    INCLUDES(Status_Reason__c, &quot;Board licensure approval (licensure programs only)&quot;),
+  NOT(ISBLANK(Status_Reason__c))))</errorConditionFormula>
+    <errorDisplayField>Status_Reason__c</errorDisplayField>
+    <errorMessage>One or more Status Reasons do not belong to the selected Status. Pending and Exempt statuses take no reasons. Remove the reasons that do not apply and save again.</errorMessage>
+</ValidationRule>

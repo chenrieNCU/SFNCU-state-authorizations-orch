@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Program disclosure approval and implementation from NU Legal</fullName>
+        <default>false</default>
+        <label>Program disclosure approval and implementation from NU Legal</label>
+    </customValue>
+    <customValue>
+        <fullName>State regulatory agency program approval</fullName>
+        <default>false</default>
+        <label>State regulatory agency program approval</label>
+    </customValue>
+    <customValue>
+        <fullName>Board licensure approval (licensure programs only)</fullName>
+        <default>false</default>
+        <label>Board licensure approval (licensure programs only)</label>
+    </customValue>
+    <customValue>
+        <fullName>Program disclosures have not been approved and/or implemented by NU Legal</fullName>
+        <default>false</default>
+        <label>Program disclosures have not been approved and/or implemented by NU Legal</label>
+    </customValue>
+    <customValue>
+        <fullName>Program does not meet the state requirements</fullName>
+        <default>false</default>
+        <label>Program does not meet the state requirements</label>
+    </customValue>
+    <customValue>
+        <fullName>Program needs state licensure board approval</fullName>
+        <default>false</default>
+        <label>Program needs state licensure board approval</label>
+    </customValue>
+    <customValue>
+        <fullName>Program does not meet the state&apos;s licensure requirements</fullName>
+        <default>false</default>
+        <label>Program does not meet the state&apos;s licensure requirements</label>
+    </customValue>
+    <customValue>
+        <fullName>Leadership determination not to offer program in the state</fullName>
+        <default>false</default>
+        <label>Leadership determination not to offer program in the state</label>
+    </customValue>
+    <masterLabel>Program State Status Reason</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

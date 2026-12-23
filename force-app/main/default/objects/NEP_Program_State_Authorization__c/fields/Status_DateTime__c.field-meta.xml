@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_DateTime__c</fullName>
+    <description>Date and time the Status last changed. Entered by the data load or by hand; no automation sets it. Field history on Status also records every change. Origin: EAPB-2314.</description>
+    <inlineHelpText>Date and time the status last changed.</inlineHelpText>
+    <label>Status Modified Date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

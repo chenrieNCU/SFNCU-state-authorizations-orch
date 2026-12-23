@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_Effective_Date__c</fullName>
+    <description>Date the status takes effect for applicants already in the Salesforce pipeline (previously Salesforce Effective Date). Required for every status. Used by Salesforce checkpoints (EAPB-2321). Origin: EAPB-2314.</description>
+    <inlineHelpText>Date the status takes effect for applicants already in Salesforce.</inlineHelpText>
+    <label>Application Effective Date</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

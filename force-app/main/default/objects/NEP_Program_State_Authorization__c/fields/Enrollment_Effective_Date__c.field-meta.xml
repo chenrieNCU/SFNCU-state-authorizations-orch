@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Enrollment_Effective_Date__c</fullName>
+    <description>Student effective date (previously SIS Effective Date): the date the status takes effect for students already in Anthology or being pushed to Anthology. Label kept as Enrollment Effective Date by decision of the product owner. Required for every status. Used by EAPB-2320 and EAPB-2321. Origin: EAPB-2314.</description>
+    <inlineHelpText>Date the status takes effect for students in Anthology or being pushed to Anthology (student effective date).</inlineHelpText>
+    <label>Enrollment Effective Date</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>
